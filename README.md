@@ -12,7 +12,7 @@ I will update this readme once the plugin has been tested and aged a little in a
 
 Note this plugin was inspired by the AMS RMX16 so that term appears a lot in the source, this plugin is in no way affilitated with Neve AMS etc..
 For ACTUAL OFFICIAL AMS-NEVE PRODUCTS VISIT THEIR WEBSITE https://www.ams-neve.com/
-nor is there any intention to put this out as a fascimile or replacement for the AMS RMX16 it simply a plugin inspired by it that doesn't aim to
+nor is there any intention to put this out as a fascimile or replacement for the AMS RMX16 it is simply a plugin inspired by it that doesn't aim to
 emulate or make a clone of the AMS RMX16 rather it aims to take some good traits or characteristics and venture off to see what results trying to
 rehash those concepts into a plugin that may allow for a similar audio character without referencing or sidebyside etc.. comparison so it is its 
 own thing but heavily inspired by the original 1980s AMS RMX16 as a jumping off point. As it is a highly respected hardware unit that serves as a 
